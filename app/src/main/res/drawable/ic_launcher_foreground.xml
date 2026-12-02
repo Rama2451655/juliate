@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nova icon: a Siri-style glowing orb (blue, purple, pink, cyan) kept inside the 66dp safe zone -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M54,54m-26,0a26,26 0 1,1 52,0a26,26 0 1,1 -52,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="30" android:startY="30" android:endX="78" android:endY="78">
+                <item android:offset="0" android:color="#FF64D2FF" />
+                <item android:offset="0.5" android:color="#FF0A84FF" />
+                <item android:offset="1" android:color="#FFBF5AF2" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M64,64m-22,0a22,22 0 1,1 44,0a22,22 0 1,1 -44,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="64" android:centerY="64" android:gradientRadius="22">
+                <item android:offset="0" android:color="#EEFF375F" />
+                <item android:offset="1" android:color="#00FF375F" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M44,66m-18,0a18,18 0 1,1 36,0a18,18 0 1,1 -36,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="44" android:centerY="66" android:gradientRadius="18">
+                <item android:offset="0" android:color="#CCBF5AF2" />
+                <item android:offset="1" android:color="#00BF5AF2" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M66,42m-18,0a18,18 0 1,1 36,0a18,18 0 1,1 -36,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="66" android:centerY="42" android:gradientRadius="18">
+                <item android:offset="0" android:color="#CC64D2FF" />
+                <item android:offset="1" android:color="#0064D2FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M45,43m-15,0a15,15 0 1,1 30,0a15,15 0 1,1 -30,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="45" android:centerY="43" android:gradientRadius="15">
+                <item android:offset="0" android:color="#AAFFFFFF" />
+                <item android:offset="1" android:color="#00FFFFFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
